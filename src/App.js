@@ -4,6 +4,25 @@ import './App.css';
 function App() {
   return (
     <div className="App">
+        <div>
+          <h1 className='Heading'>Welcome to the begining</h1>
+          <p1>of the end</p1>
+          <br></br>
+          <table align='center'>
+            <tr>
+              <th> Name </th>
+              <th> 7 </th>
+            </tr>
+            <tr>
+              <td> Alice </td>
+              <td> 30 </td>
+            </tr>
+            <tr>
+              <td> Bob </td>
+              <td> 25 </td>
+            </tr>
+          </table>
+        </div>
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
